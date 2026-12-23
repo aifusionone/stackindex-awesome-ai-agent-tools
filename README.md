@@ -27,6 +27,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 ## Frameworks
 
 - [AI SDK](https://github.com/vercel/ai) - Builds TypeScript agents that call tools and stream responses from different model providers.
+- [All AI Data API](https://allai-api.allaihq.workers.dev) - Gives agents a hosted remote MCP server and API that generate finished PDF and Word documents, invoices and quotes, and run business calculators.
 - [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) - Exposes Claude Code tools to Python applications with configurable permissions.
 - [Google Agent Development Kit](https://github.com/google/adk-python) - Provides Python components for building, evaluating and deploying agents.
 - [Haystack](https://github.com/deepset-ai/haystack) - Combines document retrieval, model calls and agent tools in modular pipelines.
